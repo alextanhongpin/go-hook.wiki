@@ -14,7 +14,7 @@ The API contains CRUD operations for the webhooks and also subscribers.
 
 ## Model
 
-Webhook model:
+`Webhook` model:
 
 ```js
 {
@@ -29,7 +29,7 @@ Webhook model:
 }
 ```
 
-Event model:
+`Event` model:
 
 ```js
 {
@@ -41,6 +41,7 @@ Event model:
   "count": 0,
   "version": "0.0.1",
   "batch_size": 10,
-  "retry_policy": {}
+  "retry_policy": {},
+  "callback_urls": []
 }
 ```
