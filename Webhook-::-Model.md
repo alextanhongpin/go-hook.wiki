@@ -26,6 +26,7 @@
   "version": "0.0.1",
   "batch_size": 10,
   "retry_policy": {},
-  "callback_urls": []
+  "callback_urls": [],
+  "url": "http://webhooks/{id}/events/{id}" 
 }
 ```
