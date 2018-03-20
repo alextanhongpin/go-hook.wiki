@@ -4,7 +4,7 @@ Allow the user to replay the events or get the history of the webhook payload by
 // webhook payload
 {
   // ...
-  url: "http://webhooks/{webhook_id}/histories/{history_id}
+  url: "http://webhooks/{webhook_id}/histories/{history_id}"
   // ...
 }
 ```
